@@ -6,7 +6,7 @@ import ThemeController from '~/components/theme-controller';
 
 export const metadata: Metadata = {
   title: 'Shingo Sato @sugarshin | sugarshin.net',
-  description: 'Shingo Sato @sugarshin | Software Developer based in Tokyo',
+  description: 'Shingo Sato @sugarshin | Product Developer based in Tokyo',
 };
 
 export default function RootLayout({

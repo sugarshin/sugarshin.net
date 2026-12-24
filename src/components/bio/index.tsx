@@ -13,8 +13,7 @@ export default function Bio({ className }: Props) {
         <span className={clsx(styles.username, styles.nowrap)}>@sugarshin</span>
       </h1>
       <div className={styles.descr}>
-        <span className={styles.nowrap}>Software Engineer</span> and{' '}
-        <span className={styles.nowrap}>Engineering Manager</span> at{' '}
+        <span className={styles.nowrap}>Product Developer</span> at{' '}
         <a
           href="https://about.dinii.jp/"
           className={styles.nowrap}

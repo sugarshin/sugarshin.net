@@ -23,10 +23,10 @@
     "typescript": "6.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
+    "@biomejs/biome": "2.6.11",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "lefthook": "2.2.4"
+    "lefthook": "2.3.3"
   }
 }

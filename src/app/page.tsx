@@ -54,7 +54,7 @@ export default function IndexPage() {
               >
                 <TerminalIcon />
               </span>
-              <span>Software Developer</span>
+              <span>Product Developer</span>
             </ListItem>
             <ListItem>
               <span
